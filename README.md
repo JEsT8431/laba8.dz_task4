@@ -24,19 +24,21 @@
 
 int main() {
     setlocale(LC_ALL, "RUS");
-    int a, n, i;
-    double product = 1.0; 
+    int a, n;
+    
 
     printf("Введите a: ");
     scanf("%d", &a);
     printf("Введите n: ");
     scanf("%d", &n);
 
-    for (i = 1; i <= n; i++) {
+    double product = (double)a;
 
-        double ni = (double)i;
+    for (int i = 1; i <= n; i++) {
 
-        product = product * (a - ni * n);
+        double ni = a - (double)i * n;
+
+        product = product * ni;
     }
 
     printf("Результат: %.2f\n", product);
@@ -55,9 +57,9 @@ int main() {
 ```
 ### Пример 2:
 ```
-Введите a: 1
-Введите n: 2
-Результат: 3,00
+Введите a: 5
+Введите n: 0
+Результат: 5,00
 ```
 ### Пример 3:
 ```
