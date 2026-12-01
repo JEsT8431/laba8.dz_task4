@@ -1,21 +1,23 @@
-﻿#include <stdio.h>
+#include <stdio.h>
 #include <locale.h>
 
 int main() {
     setlocale(LC_ALL, "RUS");
-    int a, n, i;
-    double product = 1.0; 
+    int a, n;
+    
 
     printf("Введите a: ");
     scanf("%d", &a);
     printf("Введите n: ");
     scanf("%d", &n);
 
-    for (i = 1; i <= n; i++) {
+    double product = (double)a;
 
-        double ni = (double)i;
+    for (int i = 1; i <= n; i++) {
 
-        product = product * (a - ni * n);
+        double ni = a - (double)i * n;
+
+        product = product * ni;
     }
 
     printf("Результат: %.2f\n", product);
